@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHARLY - Productos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f8f8f8;
+    }
+
+    /* Encabezado */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #fff;
+      padding: 10px 30px;
+      border-bottom: 2px solid #ddd;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      background-color: #d32f2f;
+      color: white;
+      padding: 5px 15px;
+      text-decoration: none;
+    }
+
+    .buscador {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .buscador input {
+      padding: 8px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .carrito {
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* Título principal */
+    .titulo {
+      text-align: center;
+      background-color: #b71c1c;
+      color: white;
+      padding: 20px 0;
+    }
+
+    /* Categorías */
+    .categorias {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      background-color: #a01313;
+      padding: 30px;
+    }
+
+    .categoria {
+      background-color: #d32f2f;
+      color: white;
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .categoria img {
+      width: 200px;
+      border-radius: 10px;
+    }
+
+    .categoria h3 {
+      margin: 0 0 10px 0;
+      font-size: 20px;
+      text-transform: uppercase;
+    }
+
+    .categoria ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .categoria li {
+      list-style-type: disc;
+    }
+
+    /* Productos individuales */
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      background-color: #a01313;
+      padding: 40px;
+      justify-items: center;
+    }
+
+    .producto {
+      background-color: #d32f2f;
+      color: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      width: 280px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease;
+    }
+
+    .producto:hover {
+      transform: scale(1.03);
+    }
+
+    .producto img {
+      width: 160px;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    .producto p {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    /* Pie de página */
+    footer {
+      background-color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      border-top: 2px solid #ddd;
+      font-weight: bold;
+    }
+
+    @media (max-width: 900px) {
+      .categorias {
+        grid-template-columns: 1fr;
+      }
+      .productos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .productos {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">CHARLY</a>
+    <div class="buscador">
+      <input type="text" placeholder="Buscar productos">
+      <span class="carrito">🛒</span>
+    </div>
+  </header>
+
+  <section class="titulo">
+    <h2>Nuestros productos</h2>
+  </section>
+
+  <section class="categorias">
+    <div class="categoria">
+      <img src="img/bebidas.webp" alt="Bebidas">
+      <div>
+        <h3>Bebidas</h3>
+        <ul>
+          <li>Jugos</li>
+          <li>Aguas</li>
+          <li>Refrescos</li>
+          <li>Minerales</li>
+          <li>Concentrados</li>
+          <li>Bebidas especializadas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <img src="img/alimentos.webp" alt="Alimentos">
+      <div>
+        <h3>Alimentos</h3>
+        <ul>
+          <li>Sopas</li>
+          <li>Semillas</li>
+          <li>Enlatados</li>
+          <li>Conservas</li>
+          <li>Condimentos</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <img src="img/abarrotes.webp" alt="Abarrotes">
+      <div>
+        <h3>Abarrotes</h3>
+        <ul>
+          <li>Pan</li>
+          <li>Leche</li>
+          <li>Harinas</li>
+          <li>Cereales</li>
+          <li>Café y endulzantes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <img src="img/frutas-y-verduras.jpg" alt="Frutas y verduras">
+      <div>
+        <h3>Frutas y verduras</h3>
+        <ul>
+          <li>Tomate</li>
+          <li>Aguacate</li>
+          <li>Papas</li>
+          <li>Cebollas</li>
+          <li>Frutas variadas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <img src="img/limpieza.webp" alt="Limpieza">
+      <div>
+        <h3>Limpieza</h3>
+        <ul>
+          <li>Desinfectantes</li>
+          <li>Limpiadores</li>
+          <li>Aromatizantes</li>
+          <li>Papel higiénico</li>
+          <li>Cuidado de la ropa</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <img src="img/higiene.webp" alt="Higiene y belleza">
+      <div>
+        <h3>Higiene y belleza</h3>
+        <ul>
+          <li>Jabón líquido</li>
+          <li>Desodorantes</li>
+          <li>Cuidado bucal</li>
+          <li>Cuidado del cabello</li>
+          <li>Protección sanitaria</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="productos">
+
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/4.jpg" alt="Jitomate">
+      <p>Jitomate Huaje Saladette por kg</p>
+      <p><strong>$14.99 MXN</strong></p>
+    </div>
+    </a>
+
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/5.jpg" alt="Aguacate">
+      <p>Aguacate kg</p>
+      <p><strong>$56.99 MXN</strong></p>
+    </div>
+    </a>
+
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/6.jpg" alt="Sopa Yemina">
+      <p>Sopa Yemina fideo mediano 200 g</p>
+      <p><strong>$10.40 MXN</strong></p>
+    </div>
+    </a>
+  </section>
+
+  <footer>
+    <div>Contacta con nosotros</div>
+    <div>656 123 456 7</div>
+  </footer>
+
+</body>
+</html>

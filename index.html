@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHARLY - Inicio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f8f8f8;
+    }
+
+    /* Encabezado */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #fff;
+      padding: 10px 30px;
+      border-bottom: 2px solid #ddd;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      background-color: #d32f2f;
+      color: white;
+      padding: 5px 15px;
+    }
+
+    .menu {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      background-color: #d32f2f;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .menu a:hover {
+      background-color: #a01313;
+    }
+
+    .carrito {
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* Imagen principal */
+    .banner img {
+      width: 100%;
+      height: 600pt;
+      display: block;
+    }
+
+    /* Productos destacados */
+    .destacados {
+      text-align: center;
+      background-color: #b71c1c;
+      color: white;
+      padding: 20px 0;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      background-color: #a01313;
+      padding: 40px;
+      justify-items: center;
+    }
+
+    .producto {
+      background-color: #d32f2f;
+      color: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      width: 280px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease;
+    }
+
+    .producto:hover {
+      transform: scale(1.03);
+    }
+
+    .producto img {
+      width: 160px;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    .producto p {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    /* Pie de página */
+    footer {
+      background-color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      border-top: 2px solid #ddd;
+      font-weight: bold;
+    }
+
+    @media (max-width: 900px) {
+      .productos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .productos {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">CHARLY</div>
+    <div class="menu">
+      <a href="productos.html">Productos</a>
+      <span class="carrito">🛒</span>
+    </div>
+  </header>
+
+  <div class="banner">
+    <img src="img/tienda2.jpg" alt="Carrito de compras">
+  </div>
+
+  <section class="destacados">
+    <h2>Productos destacados</h2>
+  </section>
+
+  <section class="productos">
+
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/1.jpg" alt="Suavitel">
+      <p>Suavizante de Telas Suavitel Complete Fresca Primavera 1.3L</p>
+      <p><strong>$77.00 MXN</strong></p>
+    </div>
+    </a>
+
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/2.png" alt="Coca-Cola">
+      <p>Refresco Coca-Cola Original 2.5L</p>
+      <p><strong>$35.00 MXN</strong></p>
+    </div>
+    </a>
+    
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/3.webp" alt="Leche Lucerna">
+      <p>Leche Lucerna Premium fresca entera 1L</p>
+      <p><strong>$27.00 MXN</strong></p>
+    </div>
+    </a>
+    
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/4.jpg" alt="Jitomate">
+      <p>Jitomate Huaje Saladette por kg</p>
+      <p><strong>$14.99 MXN</strong></p>
+      </div>
+      </a>
+
+      <a href="nohay.html">
+    <div class="producto">
+      <img src="img/5.jpg" alt="Aguacate">
+      <p>Aguacate kg</p>
+      <p><strong>$56.99 MXN</strong></p>
+    </div>
+    </a>
+    
+    <a href="nohay.html">
+    <div class="producto">
+      <img src="img/6.jpg" alt="Sopa Yemina">
+      <p>Sopa Yemina fideo mediano 200 g</p>
+      <p><strong>$10.40 MXN</strong></p>
+    </div>
+    </a>
+  </section>
+
+  <footer>
+    <div>Contacta con nosotros</div>
+    <div>656 123 456 7</div>
+  </footer>
+
+</body>
+</html>
